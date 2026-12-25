@@ -2,14 +2,10 @@
 
 ## Backend engineering
 
-I’m interested in how services behave when requests overlap, messages arrive twice, or a database goes offline.
+I focus on backend development with **Go, Java, and Python**. I’m particularly interested in API design, concurrent programming, and distributed systems.
 
-### Calendar · In progress
+### Engineering interests
 
-I’m designing a scheduling service in Go. One question guides the design: **if you move a meeting just as a reminder is queued, how do we keep the old reminder from going out?**
-
-| Area | Design plan |
-| --- | --- |
-| Event API | Create and reschedule events, then query them by day, week or month with Go and PostgreSQL. |
-| Reminders | Use Kafka to deliver notifications and track which reminders have already been sent. |
-| Attachments | Store meeting files in Amazon S3 and keep their metadata in PostgreSQL. |
+- **API design** — clear contracts, predictable errors, and backward compatibility.
+- **Data consistency** — how transactions and concurrent updates interact in PostgreSQL.
+- **Reliable messaging** — how services handle retries and duplicate messages without repeating work.
