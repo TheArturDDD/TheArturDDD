@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216">
+<title>Artur • Senior Software Engineer</title>
+<rect width="960" height="216" rx="16" fill="#041337"/>
+<clipPath id="c"><rect width="960" height="216" rx="16"/></clipPath>
+<g clip-path="url(#c)"><circle cx="768" cy="100" r="68" fill="#65e4ff"/>
+<path fill="#265881" d="M380 216L574 92 655 147 746 84 815 129 908 42 1000 130V220Z"/>
+<path fill="#99d6ed" d="M545 216L709 53 790 151 854 100 990 216Z"/>
+<path fill="#fff9ec" d="M709 53L631 131 674 110 680 126 704 95 743 114Z"/>
+<path fill="#0e355d" d="M709 53L743 114 704 95 758 177 640 216H980L854 100 797 149Z"/>
+<path fill="#081e43" d="M391 216L559 140 629 177 694 148 779 182 960 105V216Z"/></g>
+<g font-family="Verdana, sans-serif"><text x="45" y="60" font-size="14" letter-spacing="3" fill="#65e4ff">@THEARTURDDD</text><text x="42" y="127" font-size="62" font-weight="bold" fill="#fff9ec">Artur</text><text x="46" y="169" font-size="23" fill="#b2def2">Senior Software Engineer</text></g></svg>
