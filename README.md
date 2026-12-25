@@ -1,11 +1,19 @@
 ![Artur — Senior Software Engineer](./arctic.svg)
 
-## Backend engineering
+## Backend Engineer · Go, Java & Python
 
-I focus on backend development with **Go, Java, and Python**. I’m particularly interested in API design, concurrent programming, and distributed systems.
+I’m Artur, a software engineer focused on backend services and distributed systems. I care about how people use the APIs I design, how data stays consistent under concurrent writes, and how quickly a team can diagnose a failure in production.
 
-### Engineering interests
+### Technology stack
 
-- **API design** — clear contracts, predictable errors, and backward compatibility.
-- **Data consistency** — how transactions and concurrent updates interact in PostgreSQL.
-- **Reliable messaging** — how services handle retries and duplicate messages without repeating work.
+| Area | Technologies |
+| :--- | :--- |
+| Languages | **Go** · **Java** · **Python** · SQL · Bash |
+| APIs & communication | REST · gRPC · Protocol Buffers · WebSocket · OpenAPI |
+| Data & messaging | PostgreSQL · Redis · Apache Kafka · Goose |
+| Go libraries | net/http · database/sql · pgx · franz-go · slog |
+| Authentication | OAuth 2.0 · OpenID Connect · JWT |
+| Infrastructure | Linux · Docker · Docker Compose · Kubernetes · Helm · Terraform |
+| AWS | S3 · EC2 · RDS · IAM · VPC · ECR · Lambda · CloudWatch |
+| Observability | OpenTelemetry · Prometheus · Grafana · Loki · pprof |
+| Testing & delivery | Testcontainers · Hurl · k6 · golangci-lint · GitHub Actions · Make |
